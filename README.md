@@ -3,7 +3,6 @@
 <div align="left">
   <img src="https://www.r-project.org/logo/Rlogo.svg" height="50" alt="R Logo" style="margin-right: 20px;"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg" height="50" alt="Bitcoin Logo" style="margin-right: 20px;"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Nasdaq_Logo.svg" height="40" alt="Nasdaq Logo" />
 </div>
 <br/>
 
